@@ -1,2 +1,2 @@
-# Meu-jogo-com-ia-de-guerra-
+# meu-jogo-com-ia-de-guerra
 Meu jogo
